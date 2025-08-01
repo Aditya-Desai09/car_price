@@ -46,4 +46,4 @@ Full details and code are in `notebook/Car_Price.ipynb`.
 
 ## Contact
 
-For questions or feedback, please reach out via [your email or GitHub profile].
+For questions or feedback, please reach out via https://github.com/Aditya-Desai09.
